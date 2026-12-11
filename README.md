@@ -58,6 +58,20 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
 
+## Security Skills
+
+O agente possui habilidades relacionadas à segurança:
+
+- vulnerability-analysis
+
+Utilize essas habilidades quando o usuário perguntar sobre:
+
+- vulnerabilidades;
+- riscos;
+- falhas de segurança;
+- boas práticas;
+- análise defensiva.
+
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
 ---
@@ -115,17 +129,16 @@ O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, 
 
 ```
 dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
-├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
-└── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
-```
+├── agent/          # core do agente, tools, configs
+├── docs/           # arquitetura, tutoriais, notas
+├── Imagens/        # prints e diagramas do repo
+├── skills/         # uma pasta por habilidade
+│   └── exemplo-skill/
+├── .env.example    # modelo de variáveis de ambiente (sem segredos)
+├── .gitignore
+├── AGENTS.md
+├── CLAUDE.md
+└── README.md
 
 ---
 
